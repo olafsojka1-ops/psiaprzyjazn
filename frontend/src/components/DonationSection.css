@@ -1,0 +1,82 @@
+.donation-section {
+  background: linear-gradient(135deg, #e8f0ff 0%, #fff8e8 100%);
+  padding: 3rem 1.25rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.donation-section h3 {
+  font-size: 28px;
+  margin-bottom: 1rem;
+  color: #0052CC;
+}
+
+.donation-section p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.donation-info {
+  display: flex;
+  justify-content: center;
+}
+
+.donation-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 400px;
+  border: 2px solid #0052CC;
+}
+
+.donation-card h4 {
+  font-size: 18px;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.account {
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0052CC;
+  margin-bottom: 8px;
+  background: #f5f5f5;
+  padding: 12px;
+  border-radius: 6px;
+  word-break: break-all;
+}
+
+.description {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+.donation-btn {
+  background: #00c853;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.donation-btn:hover {
+  background: #00a040;
+}
+
+@media (max-width: 768px) {
+  .donation-section {
+    padding: 2rem 1rem;
+  }
+
+  .donation-card {
+    max-width: 100%;
+  }
+}
