@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: psiaprzyjazn
+    env: node
+    plan: free
+    buildCommand: cd frontend && npm install && npm run build && cd ..
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: REACT_APP_API_URL
+        value: https://psiaprzyjazn.onrender.com
