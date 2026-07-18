@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  psiaprzyjazn:
+    build: .
+    ports:
+      - "3000:3000"
+      - "5000:5000"
+    environment:
+      - NODE_ENV=development
+      - REACT_APP_API_URL=http://localhost:5000
+    volumes:
+      - .:/app
+      - /app/node_modules
+      - /app/frontend/node_modules
+    command: npm run dev
